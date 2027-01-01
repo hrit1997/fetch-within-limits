@@ -1,0 +1,22 @@
+{
+  "name": "fetch-within-limits",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Load many items from a rate-limited API quickly, in parallel batches that stay inside its limits.",
+  "license": "MIT",
+  "author": "Hrithik Agrawal (https://hrithik-agrawal.netlify.app)",
+  "type": "module",
+  "exports": "./src/index.ts",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "check": "tsc",
+    "benchmark": "node demo/benchmark.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "typescript": "^7.1.2"
+  }
+}
